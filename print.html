@@ -22,6 +22,30 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
+    .nav-tabs {
+      max-width: 820px;
+      margin: 0 auto 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .nav-tab {
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      background: #e2e8f0;
+      color: #334155;
+      transition: background 0.15s;
+    }
+    .nav-tab:hover {
+      background: #cbd5e1;
+    }
+    .nav-tab.active {
+      background: #1e3a8a;
+      color: #ffffff;
+    }
     .controls {
       max-width: 820px;
       margin: 0 auto 16px;
@@ -217,6 +241,12 @@
   </style>
 </head>
 <body>
+
+<nav class="nav-tabs no-print" aria-label="Документы для печати">
+  <a href="print.html" class="nav-tab active">1. Анализ MYP Year 4 (химия)</a>
+  <a href="print-dp1.html" class="nav-tab">2. Аудит IB DP1 (ManageBac)</a>
+  <a href="print-chemistry.html" class="nav-tab">3. Химия Grade 8 (практика + R7)</a>
+</nav>
 
 <div class="controls no-print">
   <div class="info">Документ для печати (формат A4 · 6 стр. в PDF)</div>
